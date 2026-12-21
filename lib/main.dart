@@ -24,7 +24,8 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
+      appBar: AppBar( centerTitle: false,
+        titleSpacing: 0,
         title: const Text(
           'Sakkarin Kanya',
           style: TextStyle(fontWeight: FontWeight.bold),
